@@ -19,7 +19,7 @@ If the key is not configured, the pill shows a hint instead of failing.
 ## Install / 安装
 
 ```sh
-dsh plugin add github:owner/dsh-bigmodel-quota
+dsh plugin add github:gbm777/dsh-bigmodel-quota
 ```
 
 Then configure the key in the DSH credential store if you have not already.
