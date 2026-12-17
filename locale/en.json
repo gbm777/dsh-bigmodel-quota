@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "BigModel plan quota",
+    "description": "Show the BigModel GLM Coding Plan 5h / weekly quota and reset time on the settings page.",
+    "detail": "docs/DETAIL.md"
+  }
+}

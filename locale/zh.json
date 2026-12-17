@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "BigModel 套餐余量",
+    "description": "在设置页显示 BigModel GLM 编程套餐的 5 小时 / 每周额度与重置时间。",
+    "detail": "docs/DETAIL.md"
+  }
+}

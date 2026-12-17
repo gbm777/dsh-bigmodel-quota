@@ -1,0 +1,3 @@
+- insert:
+    - id: bigmodel-quota
+      name: 'dsh-bigmodel-quota'
